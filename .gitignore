@@ -1,0 +1,17 @@
+# Binaries and compiled objects
+false_sharing
+numa_sweep
+compare_numa
+*.o
+*.obj
+*.exe
+*.out
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
