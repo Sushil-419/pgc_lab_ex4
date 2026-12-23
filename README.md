@@ -7,11 +7,11 @@
 **Tools:** Python 3 (Protocol Simulator) · C + OpenMP (`-O2 -fopenmp`) · numactl  
 **Platform:** Ubuntu Linux · Multi-core x86_64 Architecture · NUMA Memory Architecture  
 
-[![GitHub Repo](https://img.shields.io/badge/GitHub-pgc__lab__ex4-blue?logo=github)](https://github.com/yashw-1407/pgc_lab_ex4)
-[![Protocols](https://img.shields.io/badge/Protocols-MSI%20%7C%20MESI%20%7C%20MOESI-1f2937)](https://github.com/yashw-1407/pgc_lab_ex4)
-[![Language](https://img.shields.io/badge/Language-C%20%2B%20Python-2563eb)](https://github.com/yashw-1407/pgc_lab_ex4)
-[![Bus Traffic](https://img.shields.io/badge/Bus%20Traffic%20adjacent%E2%86%92padded-4000%E2%86%924-16a34a)](https://github.com/yashw-1407/pgc_lab_ex4)
-[![False Sharing Ratio](https://img.shields.io/badge/Adjacent%20%2F%20Padded-1.64x-ea580c)](https://github.com/yashw-1407/pgc_lab_ex4)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-pgc__lab__ex4-blue?logo=github)](https://github.com/Sushil-419/pgc_lab_ex4)
+[![Protocols](https://img.shields.io/badge/Protocols-MSI%20%7C%20MESI%20%7C%20MOESI-1f2937)](https://github.com/Sushil-419/pgc_lab_ex4)
+[![Language](https://img.shields.io/badge/Language-C%20%2B%20Python-2563eb)](https://github.com/Sushil-419/pgc_lab_ex4)
+[![Bus Traffic](https://img.shields.io/badge/Bus%20Traffic%20adjacent%E2%86%92padded-4000%E2%86%924-16a34a)](https://github.com/Sushil-419/pgc_lab_ex4)
+[![False Sharing Ratio](https://img.shields.io/badge/Adjacent%20%2F%20Padded-1.64x-ea580c)](https://github.com/Sushil-419/pgc_lab_ex4)
 
 </div>
 
